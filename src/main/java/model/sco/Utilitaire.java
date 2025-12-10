@@ -13,12 +13,12 @@ public class Utilitaire {
 
             String url = "jdbc:mysql://localhost:3306/SCOLARITEH?useSSL=false&serverTimezone=UTC";
             String user = "root";
-            String pass = "574163";   // إلا عندك password ديرو هنا
+            String pass = "574163";  
 
             conn = DriverManager.getConnection(url, user, pass);
-            System.out.println("✅ Connexion MySQL OK");
+            System.out.println(" Connexion MySQL OK");
         } catch (Exception e) {
-            System.out.println("❌ Erreur connexion DB");
+            System.out.println(" Erreur connexion DB");
             e.printStackTrace();
         }
 
