@@ -11,7 +11,7 @@ if (session.getAttribute("nf") == null) {
     nf = (NoteForm) session.getAttribute("nf");
 }
 
-List<Note> lesNotes = nf.getLesNotes(); // Supposons que getLesNotes() retourne List<Note>
+List<Note> lesNotes = nf.getLesNotes(); 
 Iterator<Note> it = lesNotes.iterator();
 float somme = 0;
 int compteur = 0;
